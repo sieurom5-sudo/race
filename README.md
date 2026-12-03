@@ -3,8 +3,8 @@
 A top-down endless racing game built for the [make.fun](https://make.fun) "Make the best racing game" bounty. Steer into open lanes, dodge red barriers, collect green checkpoints, and see how far you can go before crashing.
 
 [![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun rank](https://make.fun/badge/best-racing-game-20261202-2000/{owner}/{repo}/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
-[![make.fun reward](https://make.fun/badge/best-racing-game-20261202-2000/{owner}/{repo}/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/sieurom5-sudo/race/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/sieurom5-sudo/race/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 ## How to play
 
